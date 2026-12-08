@@ -1,5 +1,5 @@
 https://github.com/prochotwik-pv/repozytorium  
-
+https://github.com/prochotwik-pv/repozytorium/blob/main/lab1/sesje/02_sesja.jsonl
 Antigravity · Gemini 4 Argon · Medium (sesja 1) oraz Antigravity · Gemini 4 Neon · High (sesja 2)<br>  
 
 
